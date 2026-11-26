@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # AI-Powered E-Commerce Support Platform
@@ -458,3 +459,7 @@ Thanks for stopping by. If something's unclear or broken, open an issue and I'll
 [Back to top](#ai-powered-e-commerce-support-platform)
 
 </div>
+=======
+# ai-ecommerce-support-platform
+AI-Powered E-Commerce Support Platform with RAG and Automated Refund Workflows
+>>>>>>> 29139533ccbe0edb774920a0e74dffe947ce05eb
